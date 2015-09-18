@@ -8,6 +8,7 @@ Specifications for the chemical label creator:
 
 Screenshots below showing how the GHS label generator works. It’s a very simple application. A few files and a spreadsheet with the GHS info on a server.
 
+![](https://github.com/cuugal/images/blob/master/chemlabeller1.bmp)
 
 
  
